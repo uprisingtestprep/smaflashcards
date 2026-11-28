@@ -1,0 +1,3502 @@
+[
+  {
+    "front": "What is the central clinical question when assessing substance use?",
+    "back": "Whether the pattern of use causes clinically significant impairment, distress, danger, or loss of control.",
+    "id": 1,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "How is addiction described clinically?",
+    "back": "A severe, persistent pattern of compulsive substance use despite harm and a treatable health condition.",
+    "id": 2,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "Why is person-first language important in substance-related care?",
+    "back": "It keeps the person visible, reduces stigma, and can support honest discussion and return to care.",
+    "id": 3,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What are social determinants of health in substance-related care?",
+    "back": "Conditions such as housing, poverty, trauma, stigma, violence, insurance, and service access that shape risks and treatment access.",
+    "id": 4,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "Does tolerance alone establish a substance use disorder?",
+    "back": "No. Tolerance can occur during medically supervised treatment and must be interpreted in the full clinical pattern.",
+    "id": 5,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What is withdrawal?",
+    "back": "A predictable group of symptoms occurring when a substance is reduced or stopped after repeated use.",
+    "id": 6,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "Which withdrawal states can be life-threatening?",
+    "back": "Alcohol and sedative-hypnotic withdrawal can be life-threatening and require urgent medical assessment.",
+    "id": 7,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What is negative reinforcement in substance use?",
+    "back": "Using a substance because it temporarily reduces an unwanted state such as withdrawal, anxiety, pain, insomnia, or dysphoria.",
+    "id": 8,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What factors can intensify craving?",
+    "back": "Cues, stress, sleep loss, pain, withdrawal, and access to substances can rapidly increase craving.",
+    "id": 9,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What is the difference between screening and diagnosis?",
+    "back": "Screening identifies people who may need further assessment. Diagnosis requires a fuller clinical evaluation.",
+    "id": 10,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What does a complete substance-use assessment include?",
+    "back": "Use patterns, last use, overdose and withdrawal history, medicines, health conditions, safety, supports, and practical needs.",
+    "id": 11,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What are important limitations of toxicology testing?",
+    "back": "It does not measure severity, honesty, motivation, parenting ability, or worthiness for treatment, and results depend on timing and assay limits.",
+    "id": 12,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What are evidence-based medications for opioid use disorder?",
+    "back": "Methadone, buprenorphine, and extended-release naltrexone have different indications and practical requirements.",
+    "id": 13,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What is harm reduction?",
+    "back": "A clinical approach that reduces preventable injury and death while keeping people connected to respectful care.",
+    "id": 14,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What makes suspected opioid overdose an emergency?",
+    "back": "Opioids can cause slow or absent breathing. Naloxone, emergency services, and breathing support can be lifesaving.",
+    "id": 15,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "How should recurrence of use be addressed during recovery?",
+    "back": "With assessment and treatment adjustment, not punishment or discharge from care.",
+    "id": 16,
+    "chapter": 1,
+    "domain": "foundations"
+  },
+  {
+    "front": "What is the mesolimbic reward pathway?",
+    "back": "A dopamine-related pathway that includes the ventral tegmental area and projection regions such as the nucleus accumbens.",
+    "id": 17,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What is incentive salience?",
+    "back": "The learned assignment of importance to a cue, allowing it to trigger attention, urge, or craving.",
+    "id": 18,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "How does classical conditioning contribute to substance use?",
+    "back": "A previously neutral cue becomes linked to a substance effect and can later trigger craving or anticipation.",
+    "id": 19,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "How does operant conditioning contribute to substance use?",
+    "back": "Use becomes more likely when it is followed by reward or by relief from an unpleasant state.",
+    "id": 20,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "Which functions does the prefrontal cortex support?",
+    "back": "Planning, inhibition, working memory, flexible decision-making, and evaluation of delayed consequences.",
+    "id": 21,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What factors can reduce effective executive control during recovery?",
+    "back": "Intoxication, withdrawal, sleep deprivation, pain, trauma symptoms, depression, and chronic stress can reduce executive control.",
+    "id": 22,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What role does the amygdala have in addiction-related stress?",
+    "back": "It helps detect threat and assign emotional meaning, contributing to heightened reactivity under stress.",
+    "id": 23,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What is allostasis in addiction?",
+    "back": "A new unhealthy baseline in which ordinary rewards may feel less satisfying and stress sensitivity may increase.",
+    "id": 24,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What is pharmacodynamic tolerance?",
+    "back": "Reduced responsiveness of receptors or downstream signaling systems after repeated substance exposure.",
+    "id": 25,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What is pharmacokinetic tolerance?",
+    "back": "An adaptation in how the body metabolizes a substance, which can alter the substance's effects.",
+    "id": 26,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "Does physical dependence by itself establish addiction?",
+    "back": "No. Physical dependence can occur during appropriate treatment; addiction involves impaired control, compulsive use, harm, and continued use despite consequences.",
+    "id": 27,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "Why is alcohol or benzodiazepine withdrawal medically important?",
+    "back": "Severe withdrawal can include autonomic activation, seizures, delirium, and death, so risk requires medical evaluation.",
+    "id": 28,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "Why does overdose risk increase after reduced opioid use or abstinence?",
+    "back": "Tolerance can fall, so a former dose may cause respiratory depression and overdose.",
+    "id": 29,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "How can trauma contribute to continued substance use?",
+    "back": "A substance may temporarily reduce intrusive memories, hyperarousal, insomnia, or emotional distress, reinforcing use despite later harm.",
+    "id": 30,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What is the goal of cue management?",
+    "back": "To identify high-risk triggers, reduce exposure during vulnerable periods, and prepare practical alternative responses.",
+    "id": 31,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "How does contingency management support recovery?",
+    "back": "It provides immediate, structured reinforcement for target recovery behaviors, helping compete with immediate substance rewards.",
+    "id": 32,
+    "chapter": 2,
+    "domain": "neurobiology"
+  },
+  {
+    "front": "What does epidemiology examine in substance use care?",
+    "back": "It examines how health events are distributed in populations and what influences that distribution.",
+    "id": 33,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is prevalence?",
+    "back": "The proportion of a population with a condition or exposure during a defined period.",
+    "id": 34,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is incidence?",
+    "back": "The number of new cases occurring during a defined period.",
+    "id": 35,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "Why should overdose counts be interpreted with a denominator?",
+    "back": "The same number of overdoses has different meaning in populations of different sizes.",
+    "id": 36,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "Why can survey data underestimate substance use?",
+    "back": "People may fear stigma, legal consequences, child welfare involvement, employment consequences, or housing loss.",
+    "id": 37,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is polysubstance use?",
+    "back": "Use of more than one substance at the same time or during the same period.",
+    "id": 38,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "Why is a nonfatal overdose an important clinical event?",
+    "back": "It predicts future risk and creates an opportunity for naloxone, treatment, safer-use education, and connection to care.",
+    "id": 39,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "Name four social determinants that can affect substance-related risk and treatment access.",
+    "back": "Examples include housing, income, education, transport, food security, social support, discrimination, and health-care access.",
+    "id": 40,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "How can housing instability interfere with treatment?",
+    "back": "It can limit medication storage, transportation, phone access, identification, insurance documents, and appointment attendance.",
+    "id": 41,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is cultural humility?",
+    "back": "Approaching patients as experts on their experience, asking rather than assuming, and recognizing limits in one's own understanding.",
+    "id": 42,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "How can stigma affect substance use care?",
+    "back": "It can delay disclosure, reduce support, worsen communication, restrict evidence-based treatment, and create structural barriers.",
+    "id": 43,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What does health equity mean?",
+    "back": "It means giving people a fair opportunity for their best possible health by reducing barriers to care.",
+    "id": 44,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What can peer workers contribute to care?",
+    "back": "They can help people navigate services, obtain documents, understand options, reconnect after missed visits, and feel less alone.",
+    "id": 45,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is primary prevention for substance-related harm?",
+    "back": "It prevents problems before they begin through safer environments, supportive policies, and early protective supports.",
+    "id": 46,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is secondary prevention for substance-related harm?",
+    "back": "It identifies risk early through screening, brief intervention, and early treatment.",
+    "id": 47,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "Why should group-level risk data not predict an individual's future?",
+    "back": "Population patterns guide screening and resources, but individual care requires the person's own circumstances, goals, and history.",
+    "id": 48,
+    "chapter": 3,
+    "domain": "epidemiology"
+  },
+  {
+    "front": "What is the purpose of substance use screening?",
+    "back": "To identify patients who may benefit from a fuller conversation, assessment, support, or safety planning. Screening is not a diagnosis or punishment.",
+    "id": 49,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "Why is universal substance use screening recommended?",
+    "back": "Routine screening reduces stigma and avoids asking only people who fit stereotypes.",
+    "id": 50,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What should clinicians explain before screening?",
+    "back": "Explain why the questions are being asked, how information will be used, and the limits of confidentiality.",
+    "id": 51,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What details should follow an initial substance use disclosure?",
+    "back": "Ask about amount, frequency, route, last use, and combinations with other substances or medicines.",
+    "id": 52,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What does a positive screen mean?",
+    "back": "It signals a need for further assessment. It does not automatically establish a substance use disorder.",
+    "id": 53,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What does AUDIT-C assess?",
+    "back": "Alcohol use frequency, typical quantity, and frequency of heavier drinking episodes.",
+    "id": 54,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What is the NIAAA single alcohol screening question designed to identify?",
+    "back": "How often a person has had a heavy-drinking day in the past year, prompting further assessment when positive.",
+    "id": 55,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "How should clinicians ask about medication-related substance use?",
+    "back": "Ask separately about prescribed medicines, medicines used differently from the prescription, and substances obtained outside a pharmacy.",
+    "id": 56,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What are the elements of FRAMES?",
+    "back": "Feedback, Responsibility, Advice, Menu, Empathy, and Self-efficacy.",
+    "id": 57,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What is a brief intervention?",
+    "back": "A short collaborative conversation that links risk to health, elicits goals, and offers a patient-chosen next step.",
+    "id": 58,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "How does motivational interviewing address ambivalence?",
+    "back": "It uses open questions, affirmations, reflective listening, and summaries instead of arguing or forcing labels.",
+    "id": 59,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What urgent risks should be checked after a positive screen?",
+    "back": "Check for overdose, seizure, delirium, severe withdrawal, chest pain, severe agitation, suicidal thinking, medical instability, and violence risk.",
+    "id": 60,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What functional effects should assessment explore?",
+    "back": "Ask about work, school, relationships, housing, driving, parenting, sleep, nutrition, sexual health, and medication adherence.",
+    "id": 61,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "How should co-occurring mental health conditions be approached?",
+    "back": "Establish the timeline, assess safety, and treat mental health and substance-related conditions in an integrated way when possible.",
+    "id": 62,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What special screening concerns apply to older adults?",
+    "back": "Ask about falls, sleep medicines, opioid analgesics, benzodiazepines, alcohol use, memory change, and chronic medicine interactions.",
+    "id": 63,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "How should toxicology results be interpreted?",
+    "back": "Order testing for a clinical reason and interpret results in context. Timing, prescribed medicines, cross-reactivity, and assay limits matter.",
+    "id": 64,
+    "chapter": 4,
+    "domain": "screening"
+  },
+  {
+    "front": "What is the purpose of a clinical substance-use assessment?",
+    "back": "To develop an individualized understanding of risk, diagnosis, treatment needs, and patient goals.",
+    "id": 65,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What should happen at the start of a substance-use assessment?",
+    "back": "Establish privacy, explain the interview purpose and confidentiality limits, assess immediate safety, and ask what the patient hopes for.",
+    "id": 66,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "Why can the presenting concern be useful in a substance-use conversation?",
+    "back": "Requests about pain, sleep, anxiety, infection, court concerns, or family conflict may provide a respectful entry point.",
+    "id": 67,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What details belong in a substance use history?",
+    "back": "Age at first use, current pattern, route, amount, frequency, context, last use, and longest recent reduced-use or abstinent period.",
+    "id": 68,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "Why ask about combinations or sequential substance use?",
+    "back": "Combined or closely timed use can change overdose, sedation, withdrawal, interaction, and injury risks.",
+    "id": 69,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "Why assess the function of substance use?",
+    "back": "It identifies needs such as pain relief, sleep, panic control, nausea relief, or withdrawal avoidance that treatment must address.",
+    "id": 70,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "How should prior treatment history be explored?",
+    "back": "With curiosity about what helped, what felt unsafe or inaccessible, prior withdrawal, effective medications, and practical barriers.",
+    "id": 71,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What are the four DSM-5-TR substance use disorder symptom groups?",
+    "back": "Impaired control, social impairment, risky use, and pharmacologic features.",
+    "id": 72,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What symptom count generally supports a substance use disorder diagnosis for most substances?",
+    "back": "Two or more relevant symptoms within a twelve-month period, interpreted in clinical context.",
+    "id": 73,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "Does tolerance or withdrawal during correctly prescribed treatment alone establish a substance use disorder?",
+    "back": "No. Physiologic adaptation alone is insufficient; assess behavior, harms, impaired control, and the full clinical context.",
+    "id": 74,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What co-occurring mental health concerns should be assessed?",
+    "back": "Mood, anxiety, trauma symptoms, psychosis, mania, cognition, sleep, pain, eating concerns, and suicidality.",
+    "id": 75,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "How does a timeline assist psychiatric diagnosis during substance-use assessment?",
+    "back": "It clarifies whether symptoms predated use, occur during intoxication or withdrawal, or persist during sustained recovery.",
+    "id": 76,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "Why assess withdrawal risk before advising abrupt cessation?",
+    "back": "Alcohol and sedative-hypnotic withdrawal can become dangerous, and opioid withdrawal can increase later overdose risk when tolerance falls.",
+    "id": 77,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What questions help assess dangerous alcohol or sedative-hypnotic withdrawal?",
+    "back": "Ask about daily use, last use, prior seizures, delirium, hallucinations, serious medical illness, and prior medically managed withdrawal.",
+    "id": 78,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What does a useful risk formulation include?",
+    "back": "Immediate harms, factors increasing risk, protective factors, and specific actions that reduce risk today.",
+    "id": 79,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "How should clinicians document substance-use assessment findings?",
+    "back": "Use observable, non-stigmatizing language and document patterns, diagnostic impression, risks, goals, shared decisions, treatment, and safety planning.",
+    "id": 80,
+    "chapter": 5,
+    "domain": "assessment"
+  },
+  {
+    "front": "What is precontemplation in the stages-of-change model?",
+    "back": "A stage in which a person may not identify substance use as a problem, may feel change is impossible, or may have more urgent concerns.",
+    "id": 81,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is contemplation in the stages-of-change model?",
+    "back": "A stage in which a person recognizes some harms and possible benefits of change but remains uncertain about what to do.",
+    "id": 82,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What commonly shows that a person has entered preparation?",
+    "back": "They begin considering a concrete plan, such as contacting a service, telling a trusted person, or setting a date.",
+    "id": 83,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What distinguishes action from maintenance?",
+    "back": "Action is a clear behavior change. Maintenance is ongoing practice of skills and supports that help the change continue.",
+    "id": 84,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "How should recurrence of use be understood clinically?",
+    "back": "As information about needs, triggers, treatment fit, and safety risks, not as moral failure or proof that care should end.",
+    "id": 85,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What does OARS stand for in motivational interviewing?",
+    "back": "Open questions, affirmations, reflections, and summaries. These skills support a collaborative conversation about goals and change.",
+    "id": 86,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is an open question in motivational interviewing?",
+    "back": "A question that cannot be answered only with yes or no and invites the person to describe their experience.",
+    "id": 87,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is an affirmation in motivational interviewing?",
+    "back": "A statement that notices strengths, values, or effort without false praise, such as recognizing persistence during difficult circumstances.",
+    "id": 88,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is a reflection in motivational interviewing?",
+    "back": "A response that restates the person's meaning or emotion to show understanding and encourage further exploration.",
+    "id": 89,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is a double-sided reflection?",
+    "back": "A reflection that acknowledges both the perceived benefits of current substance use and the person's concerns about its consequences.",
+    "id": 90,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is the righting reflex?",
+    "back": "The urge to correct, persuade, or warn immediately. It can make people feel judged or controlled and increase resistance.",
+    "id": 91,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "How should a clinician offer safety information using motivational interviewing?",
+    "back": "Ask permission, share brief plain facts, then ask what the person thinks about the information.",
+    "id": 92,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is change talk?",
+    "back": "Language that favors change, including statements of desire, ability, reasons, need, commitment, or steps already taken.",
+    "id": 93,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What should a collaborative change plan include?",
+    "back": "A specific behavior, timing, supports or services, likely barriers, and a plan for responding when a barrier occurs.",
+    "id": 94,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "Why is overdose risk higher after reduced opioid use?",
+    "back": "Opioid tolerance can decrease quickly, so returning to a previous dose may cause overdose. Reassess safety and naloxone access.",
+    "id": 95,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "Which alcohol or sedative withdrawal features need urgent clinical assessment?",
+    "back": "Prior seizures, delirium, severe withdrawal, serious medical illness, pregnancy, or limited safe support at home increase concern.",
+    "id": 96,
+    "chapter": 6,
+    "domain": "motivation"
+  },
+  {
+    "front": "What is the central aim of harm reduction?",
+    "back": "To reduce illness, injury, death, and other harms related to substance use, whether or not a person chooses abstinence.",
+    "id": 97,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Does harm reduction require abstinence before care is offered?",
+    "back": "No. People can receive respectful health care, overdose prevention, infection treatment, and support at every stage.",
+    "id": 98,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Why can opioid overdose risk increase after a period without opioid use?",
+    "back": "Tolerance can decrease quickly, so a previously familiar amount may become life-threatening.",
+    "id": 99,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Which substance combinations especially increase opioid overdose risk?",
+    "back": "Combining opioids with alcohol, benzodiazepines, or other sedating medicines can dangerously slow breathing.",
+    "id": 100,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What are key signs of possible opioid overdose?",
+    "back": "Unresponsiveness, slow or absent breathing, blue or gray lips, gurgling or snoring sounds, and pinpoint pupils.",
+    "id": 101,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What should happen when opioid overdose is suspected?",
+    "back": "Call emergency services, give naloxone if available, support breathing if trained, and remain with the person until help arrives.",
+    "id": 102,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Why is emergency observation needed after naloxone is used?",
+    "back": "Naloxone can wear off before opioid effects end, allowing recurrent sedation and breathing problems.",
+    "id": 103,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What information should a substance-use assessment include?",
+    "back": "Ask what is used, amount, frequency, route, setting, mixing, overdose history, withdrawal risk, goals, and practical needs.",
+    "id": 104,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Can a urine drug test alone diagnose a substance use disorder?",
+    "back": "No. Diagnosis requires a careful history of impaired control, craving, hazardous use, harm, tolerance, and withdrawal.",
+    "id": 105,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Why should heavy alcohol or sedative use not be stopped abruptly without assessment?",
+    "back": "Withdrawal can cause seizures, delirium, severe confusion, and death, so prompt clinical assessment is needed.",
+    "id": 106,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What injection practices reduce infection transmission?",
+    "back": "Use new sterile needles and syringes for every injection and avoid sharing preparation equipment.",
+    "id": 107,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Which injection-site symptoms need urgent medical evaluation?",
+    "back": "Spreading redness, severe pain, fever, chills, confusion, shortness of breath, or chest pain need urgent evaluation.",
+    "id": 108,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What does low-threshold service mean?",
+    "back": "A service that reduces unnecessary barriers to entry, such as cost, timing, paperwork, or punitive rules.",
+    "id": 109,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "How should clinicians respond after a missed appointment or return to use?",
+    "back": "Offer renewed contact, reassess risks and barriers, and keep care available rather than using automatic discharge.",
+    "id": 110,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What person-first language can be used when discussing substance use?",
+    "back": "Use terms such as person who uses drugs or person with alcohol use disorder, and ask about preferred language.",
+    "id": 111,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "Which symptoms require immediate emergency escalation in this setting?",
+    "back": "Suspected overdose, severe breathing difficulty, chest pain, seizure, delirium, severe confusion, dangerous agitation, or very high body temperature.",
+    "id": 112,
+    "chapter": 7,
+    "domain": "harm_reduction"
+  },
+  {
+    "front": "What is alcohol use disorder?",
+    "back": "A treatable health condition in which alcohol use causes meaningful distress or problems in a person's life.",
+    "id": 113,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What information should be collected about current alcohol use?",
+    "back": "Ask about beverage type, container size, frequency, typical amount, largest recent amount, and timing of the last drink.",
+    "id": 114,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Why can asking only how many drinks someone has be misleading?",
+    "back": "Large pours, cocktails, high-strength beer, and large bottles may contain more than one standard drink.",
+    "id": 115,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Name four features that can support an AUD diagnosis.",
+    "back": "Examples include impaired control, craving, unsuccessful efforts to cut down, hazardous use, continued use despite harm, tolerance, and withdrawal.",
+    "id": 116,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Is withdrawal required to diagnose alcohol use disorder?",
+    "back": "No. A person can have major alcohol-related harms and impaired control without noticeable withdrawal symptoms.",
+    "id": 117,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What withdrawal symptoms should clinicians ask about?",
+    "back": "Ask about tremor, sweating, nausea, anxiety, insomnia, rapid heartbeat, seizures, hallucinations, and severe confusion.",
+    "id": 118,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Which factors increase concern for severe alcohol withdrawal?",
+    "back": "Previous severe withdrawal, daily heavy use, medical illness, pregnancy, older age, sedative co-use, and limited support increase concern.",
+    "id": 119,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "When should a person with heavy alcohol use not be advised to stop alone at home?",
+    "back": "When there is heavy daily use, prior withdrawal seizures, hallucinations, delirium, serious illness, or concurrent sedative use.",
+    "id": 120,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What immediate safety topics belong in an alcohol assessment?",
+    "back": "Assess suicide, self-harm, violence, coercion, home safety, driving, hazardous work, childcare, firearms, injuries, and other substances.",
+    "id": 121,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Why is alcohol combined with opioids or sedatives dangerous?",
+    "back": "The combination can dangerously slow breathing and increase the risk of fatal overdose.",
+    "id": 122,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What is the purpose of laboratory tests in alcohol-related care?",
+    "back": "Tests help identify complications and guide treatment, but no laboratory result alone confirms or excludes AUD.",
+    "id": 123,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What are examples of behavioral treatments for AUD?",
+    "back": "Cognitive behavioral therapy, motivational enhancement, contingency management, relapse prevention, family work when safe, peer coaching, and mutual-help groups.",
+    "id": 124,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What are three FDA-approved medication options for AUD in the United States?",
+    "back": "Naltrexone, acamprosate, and disulfiram are approved options. Medication choice depends on goals, health conditions, other substances, and preferences.",
+    "id": 125,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What must be reviewed before naltrexone is considered?",
+    "back": "Review current or anticipated opioid use and liver status because naltrexone can precipitate opioid withdrawal and affect pain treatment.",
+    "id": 126,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "Why is thiamine important in hospital or emergency alcohol-related care?",
+    "back": "Poor intake and heavy alcohol use can contribute to deficiency. Timely clinician-directed thiamine may help prevent lasting neurologic injury.",
+    "id": 127,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What is a respectful way to discuss alcohol use?",
+    "back": "Use person-first language, ask permission when possible, explain why questions are needed, and respond with curiosity rather than judgment.",
+    "id": 128,
+    "chapter": 8,
+    "domain": "alcohol"
+  },
+  {
+    "front": "What is alcohol withdrawal?",
+    "back": "A physiologic response that can occur when heavy, regular alcohol use stops or decreases sharply.",
+    "id": 129,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What early symptoms can occur in alcohol withdrawal?",
+    "back": "Anxiety, irritability, tremor, sweating, nausea, vomiting, headache, poor sleep, palpitations, and increased blood pressure.",
+    "id": 130,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "When can alcohol withdrawal symptoms begin?",
+    "back": "Within hours after the last drink or a substantial reduction in alcohol use.",
+    "id": 131,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What is a key predictor of future severe alcohol withdrawal?",
+    "back": "A history of prior severe withdrawal, especially withdrawal seizure or delirium.",
+    "id": 132,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "Can withdrawal occur with alcohol still measurable in the blood?",
+    "back": "Yes. A rapid drop from a person's usual alcohol level can trigger withdrawal before the level reaches zero.",
+    "id": 133,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What are signs of alcohol withdrawal delirium?",
+    "back": "Severe confusion, agitation, autonomic instability, disorientation, and sometimes hallucinations.",
+    "id": 134,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "Why should other causes be considered during suspected alcohol withdrawal?",
+    "back": "Infection, head injury, low glucose, medication effects, bleeding, liver failure, and other conditions can mimic or worsen withdrawal.",
+    "id": 135,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What immediate checks begin acute assessment of suspected withdrawal?",
+    "back": "Airway, breathing, circulation, consciousness, vital signs, oxygenation when available, glucose when indicated, hydration, temperature, and injury.",
+    "id": 136,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "When may a structured withdrawal scale be unreliable?",
+    "back": "When communication is impaired by delirium, severe cognitive impairment, language barriers without interpretation, or another similar illness.",
+    "id": 137,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "Which factors can make outpatient withdrawal unsafe?",
+    "back": "Prior seizure or delirium, severe symptoms, serious illness, pregnancy, sedative co-use, unsafe circumstances, or inadequate support.",
+    "id": 138,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What should be done during a suspected withdrawal seizure?",
+    "back": "Protect the person from injury, do not put objects in the mouth, time the event if possible, and activate emergency services.",
+    "id": 139,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "Why is clinician-directed medication important in alcohol withdrawal?",
+    "back": "Sedating medicines can reduce seizure and delirium risk but may suppress breathing, especially with alcohol, opioids, or other sedatives.",
+    "id": 140,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What supportive measures are useful in acute alcohol withdrawal care?",
+    "back": "A calm low-stimulation setting, frequent reassessment, fluids and nutrition as appropriate, symptom treatment, and fall prevention.",
+    "id": 141,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What findings raise concern for Wernicke encephalopathy?",
+    "back": "Confusion, unsteady gait, and eye movement abnormalities, especially with poor intake, vomiting, weight loss, or malabsorption.",
+    "id": 142,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "How should staff communicate with someone experiencing withdrawal delirium?",
+    "back": "Speak simply, identify yourself, reorient without arguing about perceptions, reduce stimulation, and obtain urgent monitored care.",
+    "id": 143,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What should follow withdrawal stabilization?",
+    "back": "A planned connection to ongoing alcohol use disorder treatment, with a named service, appointment, and supports chosen by the person.",
+    "id": 144,
+    "chapter": 9,
+    "domain": "alcohol_withdrawal"
+  },
+  {
+    "front": "What is opioid use disorder?",
+    "back": "A treatable medical condition involving a harmful pattern of opioid use with clinically significant problems or loss of control.",
+    "id": 145,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "Does physical dependence alone establish opioid use disorder?",
+    "back": "No. Dependence means withdrawal can occur when an opioid is reduced or stopped; diagnosis also requires a harmful pattern of use and consequences.",
+    "id": 146,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What does a positive substance-use screen indicate?",
+    "back": "It indicates the need for a fuller assessment. A positive screen is not itself a diagnosis.",
+    "id": 147,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What is the role of toxicology testing in opioid use assessment?",
+    "back": "It may clarify recent exposure or guide safe prescribing, but it does not measure disorder severity or replace a respectful interview.",
+    "id": 148,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "How is opioid use disorder severity classified using Diagnostic and Statistical Manual criteria?",
+    "back": "Two or three criteria indicate mild disorder, four or five indicate moderate disorder, and six or more indicate severe disorder.",
+    "id": 149,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "When should tolerance and withdrawal not be counted alone toward opioid use disorder diagnosis?",
+    "back": "When they occur during opioid treatment taken exactly as prescribed.",
+    "id": 150,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What signs suggest opioid poisoning?",
+    "back": "Severe sleepiness, slow or absent breathing, blue or gray lips or skin, inability to wake, and pinpoint pupils.",
+    "id": 151,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "Why can opioid withdrawal still be dangerous despite usually not being life-threatening by itself?",
+    "back": "It can cause dehydration, worsen illness, lead to return to use, and increase overdose risk after tolerance falls.",
+    "id": 152,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What are the three evidence-based medications for opioid use disorder?",
+    "back": "Methadone, buprenorphine, and extended-release naltrexone.",
+    "id": 153,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "How does methadone help treat opioid use disorder?",
+    "back": "As a full opioid agonist, it prevents withdrawal and reduces craving when prescribed at an effective individualized dose.",
+    "id": 154,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "Why should standard buprenorphine induction begin when objective withdrawal is present?",
+    "back": "Starting too soon after a full opioid agonist can trigger sudden, intense precipitated withdrawal.",
+    "id": 155,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What must occur before starting extended-release naltrexone?",
+    "back": "The person must complete withdrawal and remain opioid-free for an adequate interval based on the opioid used and clinical situation.",
+    "id": 156,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "Why is withdrawal management alone not adequate treatment for opioid use disorder?",
+    "back": "It may relieve symptoms but lowers tolerance, leaving a person vulnerable to fatal overdose if they return to prior opioid amounts.",
+    "id": 157,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What is a warm handoff in opioid use disorder care?",
+    "back": "A planned connection in which the next service knows the patient is coming and has needed information to continue care.",
+    "id": 158,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What should bystanders do for suspected opioid poisoning?",
+    "back": "Call emergency services, give naloxone, support breathing if trained, place the person on their side if breathing resumes, and stay with them.",
+    "id": 159,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "Why is overdose risk high after detoxification, hospitalization, incarceration, or missed medication treatment?",
+    "back": "Tolerance can drop quickly, so returning to a previously used amount can cause overdose.",
+    "id": 160,
+    "chapter": 10,
+    "domain": "opioids"
+  },
+  {
+    "front": "What is physical dependence on opioids?",
+    "back": "A biological adaptation after regular opioid exposure that can occur even when medication is taken as prescribed. It is not, by itself, opioid use disorder.",
+    "id": 161,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What is opioid withdrawal?",
+    "back": "A syndrome that can occur when a physically dependent person reduces or stops opioid use, or receives an opioid-blocking medication.",
+    "id": 162,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Name common opioid withdrawal symptoms.",
+    "back": "Anxiety, restlessness, yawning, tearing, runny nose, sweating, chills, dilated pupils, aches, abdominal cramping, nausea, vomiting, diarrhea, and insomnia.",
+    "id": 163,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What are major risks during opioid withdrawal?",
+    "back": "Dehydration, complications of other illnesses, severe distress or suicide risk, and return to opioid use after tolerance has fallen.",
+    "id": 164,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Which warning signs during withdrawal require prompt medical evaluation?",
+    "back": "Severe abdominal pain, blood in vomit or stool, persistent high fever, confusion, chest pain, fainting, or severe shortness of breath.",
+    "id": 165,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What are typical signs of opioid overdose?",
+    "back": "Unusual sleepiness or unresponsiveness, slow or absent breathing, snoring or gurgling, blue or gray lips, cool clammy skin, and often very small pupils.",
+    "id": 166,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Do normal-sized pupils rule out opioid overdose?",
+    "back": "No. Pupils may be normal-sized with mixed substances or certain opioids. Breathing and responsiveness are the immediate priorities.",
+    "id": 167,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What should happen first in a suspected opioid overdose?",
+    "back": "Activate emergency response, do not leave the person alone, try to wake them, and assess whether breathing is effective.",
+    "id": 168,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What should a bystander do when breathing is absent or ineffective?",
+    "back": "Provide rescue breathing and CPR when trained and directed by local emergency dispatch, while emergency help is on the way.",
+    "id": 169,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "When should a breathing but unconscious person be placed on their side?",
+    "back": "Place them in a recovery position while monitoring them, because they remain at risk for worsening sedation or breathing problems.",
+    "id": 170,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What is naloxone?",
+    "back": "An opioid antagonist that can reverse opioid-related respiratory depression. Give it when overdose is suspected and it is available under local protocol.",
+    "id": 171,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Why is emergency evaluation needed after naloxone works?",
+    "back": "Naloxone may wear off before the opioid, allowing sedation and respiratory depression to return, especially with long-acting opioids or sedative co-exposure.",
+    "id": 172,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What is precipitated withdrawal?",
+    "back": "Sudden severe withdrawal that can occur when buprenorphine displaces other opioids from receptors before an appropriate induction time.",
+    "id": 173,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Which medications can support long-term treatment for opioid use disorder?",
+    "back": "Buprenorphine and methadone are common options. Extended-release naltrexone may be appropriate after opioid-free preparation in selected circumstances.",
+    "id": 174,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "Why is withdrawal management alone insufficient for many people?",
+    "back": "Without connection to continuing treatment and harm-reduction support, return to opioid use and overdose remain more likely.",
+    "id": 175,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What is a warm connection to care after overdose or withdrawal?",
+    "back": "A direct, practical link to follow-up care that addresses medication treatment, appointments, naloxone, mental health, and barriers such as housing or transportation.",
+    "id": 176,
+    "chapter": 11,
+    "domain": "opioid_safety"
+  },
+  {
+    "front": "What substances are included in stimulant use disorders discussed in this chapter?",
+    "back": "Cocaine, methamphetamine, amphetamines, prescription stimulants used nonmedically, and related synthetic stimulants can be involved.",
+    "id": 177,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What makes stimulant use disorder a diagnosis?",
+    "back": "A pattern of stimulant use causing clinically significant impairment or distress, reflected by diagnostic features such as cravings, loss of control, and continued use despite harm.",
+    "id": 178,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "Does tolerance protect a person from stimulant toxicity?",
+    "back": "No. Frequent use does not prevent dangerous arrhythmias, stroke, hyperthermia, or stimulant-induced psychosis.",
+    "id": 179,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What questions are important in a stimulant use assessment?",
+    "back": "Ask about substance, amount, frequency, route, last use, cravings, triggers, periods of abstinence, prior treatment, co-use, and goals.",
+    "id": 180,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What medical symptoms after stimulant use need urgent evaluation?",
+    "back": "Chest pain, fainting, severe headache, one-sided weakness, seizures, high fever, severe confusion, severe shortness of breath, or markedly abnormal vital signs.",
+    "id": 181,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What symptoms can occur during a stimulant crash?",
+    "back": "Fatigue, long sleep, depressed mood, irritability, anxiety, increased appetite, slowed thinking, and strong cravings are common.",
+    "id": 182,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "Why is early stimulant withdrawal a high-risk period?",
+    "back": "Profound depression, suicidal thinking, exhaustion, impaired judgment, and strong cravings can increase risk of harm and return to use.",
+    "id": 183,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "How should drug testing be used in stimulant care?",
+    "back": "Use testing selectively to support care, explain its purpose and limits, and interpret results alongside history and clinical judgment.",
+    "id": 184,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What is contingency management?",
+    "back": "A behavioral treatment that provides agreed tangible rewards for treatment attendance or objective recovery goals.",
+    "id": 185,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What can cognitive behavioral therapy address in stimulant use disorder?",
+    "back": "It can help identify links among situations, thoughts, emotions, and use while building skills for cravings, offers, and high-risk periods.",
+    "id": 186,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "Is there a universally approved medication specifically for stimulant use disorder?",
+    "back": "No. In many jurisdictions, no medication is approved specifically for stimulant use disorder; prescribing is individualized and complements psychosocial care.",
+    "id": 187,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What are supportive priorities during stimulant withdrawal?",
+    "back": "Support rest, sleep restoration, food, hydration, emotional support, repeated safety assessment, and a written plan for cravings and high-risk settings.",
+    "id": 188,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "How can sleep loss affect stimulant-related risks?",
+    "back": "Several nights of little sleep can worsen paranoia, impulsivity, depressed mood, and psychotic symptoms.",
+    "id": 189,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "Why might naloxone be offered to people who use stimulants?",
+    "back": "Stimulants may be contaminated with opioids. Naloxone can reverse an opioid overdose, though it does not reverse stimulant toxicity.",
+    "id": 190,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What health risks should be assessed for people who inject stimulants?",
+    "back": "Assess for skin and soft-tissue infection, endocarditis, and blood-borne infections, while offering testing and prevention based on consent and risk.",
+    "id": 191,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "How should clinicians respond to a lapse in recovery?",
+    "back": "Treat it as information about triggers and unmet needs, then strengthen safety planning and continue respectful, active support.",
+    "id": 192,
+    "chapter": 12,
+    "domain": "stimulants"
+  },
+  {
+    "front": "What is cannabis use disorder?",
+    "back": "It is a treatable health condition in which cannabis use causes clinically significant distress or impairment.",
+    "id": 193,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Which cannabis compound is most associated with intoxication?",
+    "back": "Delta-9-tetrahydrocannabinol, usually called THC, is most associated with intoxication.",
+    "id": 194,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Why can edibles cause unexpectedly intense intoxication?",
+    "back": "Effects can be delayed, leading someone to take more before the initial amount is felt.",
+    "id": 195,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Name common features of cannabis withdrawal.",
+    "back": "Common features include irritability, anxiety, restlessness, low mood, sleep difficulty, vivid dreams, decreased appetite, headache, stomach discomfort, and craving.",
+    "id": 196,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Is cannabis withdrawal usually medically dangerous like alcohol or sedative withdrawal?",
+    "back": "It is usually not medically dangerous in the same way, but it can be distressing and increase the likelihood of returning to use.",
+    "id": 197,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What should a cannabis assessment ask about products?",
+    "back": "Ask about product type, amount, frequency, route, THC concentration when known, concentrates, edibles, synthetic cannabinoids, and unregulated products.",
+    "id": 198,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What are examples of cannabis use disorder features?",
+    "back": "Examples include using more than intended, unsuccessful cut-down efforts, craving, harmful consequences, tolerance, and withdrawal.",
+    "id": 199,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "How is cannabis use disorder severity determined?",
+    "back": "Severity is based on the number of diagnostic features present.",
+    "id": 200,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Why is co-use assessment important?",
+    "back": "Alcohol, nicotine, opioids, sedatives, stimulants, and prescribed medicines can change risk and indicate other needs.",
+    "id": 201,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "When do severe psychiatric symptoms after cannabis use need urgent assessment?",
+    "back": "Urgent assessment is needed for severe confusion, hallucinations with unsafe behavior, extreme agitation, or immediate suicide risk.",
+    "id": 202,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What is cannabinoid hyperemesis syndrome?",
+    "back": "It is a pattern of recurrent nausea and vomiting that can occur in some people who use cannabis frequently over a long period.",
+    "id": 203,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "Do hot showers diagnose cannabinoid hyperemesis syndrome?",
+    "back": "No. Some people report temporary relief, but hot showers are not diagnostic and can cause burns or dehydration.",
+    "id": 204,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What are main psychosocial treatments for cannabis use disorder?",
+    "back": "Cognitive behavioral therapy, motivational enhancement approaches, contingency management, and family-based approaches when safe and welcome are key options.",
+    "id": 205,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What can a high-risk situation plan include?",
+    "back": "It can name a support person, a safer place, alternative activities, and steps to leave an environment where use is likely.",
+    "id": 206,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "How should clinicians respond to a lapse?",
+    "back": "Treat it as useful information about triggers and needed support, not as failure or loss of all progress.",
+    "id": 207,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What cannabis safety advice applies to driving and machinery?",
+    "back": "Do not drive, cycle in traffic, operate machinery, or do safety-sensitive tasks while intoxicated or impaired.",
+    "id": 208,
+    "chapter": 13,
+    "domain": "cannabis"
+  },
+  {
+    "front": "What are common signs of excessive sedative use?",
+    "back": "Sedation, poor coordination, slowed thinking, memory gaps, slurred speech, and impaired judgment are common.",
+    "id": 209,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "Why are older adults especially vulnerable to sedative harms?",
+    "back": "They have increased risk of falls, confusion, and delirium, especially with other illnesses or medicines.",
+    "id": 210,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What combination creates a particularly high overdose risk with sedatives?",
+    "back": "Combining sedatives with opioids or alcohol can dangerously slow breathing and cause coma or fatal respiratory depression.",
+    "id": 211,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What does tolerance mean in sedative use?",
+    "back": "Tolerance means the body adapts so the same amount produces less effect, which may lead a person to take more.",
+    "id": 212,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What does physical dependence mean?",
+    "back": "Physical dependence means the body has adapted enough that abrupt reduction can cause withdrawal symptoms.",
+    "id": 213,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "Can physical dependence alone diagnose sedative use disorder?",
+    "back": "No. Dependence can occur during regular prescribed treatment and does not by itself establish a substance use disorder.",
+    "id": 214,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What severe complications can occur during sedative withdrawal?",
+    "back": "Seizures, delirium, psychosis, and severe agitation can occur and require urgent medical assessment.",
+    "id": 215,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What information should be gathered first during a possible sedative overdose assessment?",
+    "back": "Ask what was taken, how much, by which route, when it was taken, and whether other substances were used.",
+    "id": 216,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "Which overdose warning signs require emergency help?",
+    "back": "Very slow, shallow, irregular, or stopped breathing; inability to wake; severe confusion; bluish or gray lips or skin; and collapse.",
+    "id": 217,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "Why should a person with possible sedative overdose not drive themselves?",
+    "back": "Reduced consciousness, impaired judgment, and breathing problems can worsen quickly and make driving unsafe.",
+    "id": 218,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What is an important limitation of routine drug testing for benzodiazepines?",
+    "back": "Some routine tests miss particular benzodiazepines, and a positive result does not prove current impairment.",
+    "id": 219,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "Why should regular sedative use not be stopped suddenly without assessment?",
+    "back": "Abrupt reduction can cause medically dangerous withdrawal, particularly after long-term or high-dose use.",
+    "id": 220,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What factors may indicate a need for medically supervised withdrawal?",
+    "back": "Prior seizures or delirium, unstable physical health, severe mental illness, pregnancy with complex needs, heavy polysubstance use, or no safe monitoring setting.",
+    "id": 221,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "How can cognitive behavioral therapy support people reducing sedative use?",
+    "back": "It can address insomnia, panic, anxiety, trauma-related symptoms, substance use patterns, and avoided situations.",
+    "id": 222,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What is a helpful motivational interviewing question for sedative use?",
+    "back": "Ask what the sedative helps with, what it costs, and what the person wants life to look like in coming months.",
+    "id": 223,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "How can family members support someone using sedatives?",
+    "back": "They can listen, learn overdose and withdrawal signs, offer transport, and reduce alcohol or unused medicines in shared spaces.",
+    "id": 224,
+    "chapter": 14,
+    "domain": "sedatives"
+  },
+  {
+    "front": "What drives tobacco dependence?",
+    "back": "Nicotine drives dependence. Combustion from burning tobacco causes much of the serious smoke-related harm.",
+    "id": 225,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "Name common nicotine withdrawal symptoms.",
+    "back": "Craving, irritability, restlessness, anxiety, low mood, poor concentration, increased appetite, and disturbed sleep are common.",
+    "id": 226,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "When do nicotine withdrawal symptoms often peak?",
+    "back": "Symptoms often peak during the first several days, then ease. Cue-triggered cravings may return for months.",
+    "id": 227,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "Why ask about nicotine rather than cigarettes alone?",
+    "back": "People may not view vaping, oral nicotine pouches, or smokeless products as tobacco use. Direct nicotine questions improve detection.",
+    "id": 228,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What features suggest nicotine dependence?",
+    "back": "Features include strong cravings, unsuccessful attempts to stop, withdrawal, using more than intended, and continued use despite harm.",
+    "id": 229,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What should clinicians explore about previous quit attempts?",
+    "back": "Ask what helped, what triggered return to use, and what strengths the person demonstrated during the attempt.",
+    "id": 230,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "How should a clinician discuss smoking and stress?",
+    "back": "Validate the person's experience while explaining that short-term relief often comes from ending nicotine withdrawal.",
+    "id": 231,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What are the main elements of brief tobacco treatment?",
+    "back": "Ask about use, advise stopping respectfully, assess willingness, assist with a plan, and arrange follow-up.",
+    "id": 232,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What is a useful response to a craving?",
+    "back": "Teach the person to wait, distract themselves, and use a planned coping skill because cravings rise and fall like waves.",
+    "id": 233,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What types of behavioral support can help smoking cessation?",
+    "back": "Individual counseling, group treatment, telephone coaching, text support, digital programs, and supportive involvement from others can help.",
+    "id": 234,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What forms of nicotine replacement therapy may be available?",
+    "back": "Forms include patches, gum, lozenges, inhalers, and nasal sprays in some settings. Selection should receive professional guidance.",
+    "id": 235,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "When may combination nicotine replacement therapy be appropriate?",
+    "back": "Under professional guidance, a steady background product may be combined with a faster-acting product for breakthrough cravings.",
+    "id": 236,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "How should a lapse after quitting be understood?",
+    "back": "A lapse is useful information about triggers and support needs, not proof that treatment failed.",
+    "id": 237,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What symptoms require urgent assessment during a quit attempt?",
+    "back": "Severe chest symptoms, significant breathing problems, neurological symptoms, acute mental health risk, and suspected poisoning need urgent evaluation.",
+    "id": 238,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "Why is pregnancy a priority time for tobacco support?",
+    "back": "Smoking raises risks including miscarriage, placental problems, premature birth, low birth weight, stillbirth, and sudden unexpected infant death.",
+    "id": 239,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "How can households reduce nicotine-related harm to children?",
+    "back": "Keep homes and cars smoke-free, store nicotine products securely, and seek immediate advice for suspected poisoning.",
+    "id": 240,
+    "chapter": 15,
+    "domain": "tobacco"
+  },
+  {
+    "front": "What are classic hallucinogens?",
+    "back": "They include LSD, psilocybin-containing mushrooms, mescaline, and some newer psychoactive substances.",
+    "id": 241,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What effects can dissociative substances produce?",
+    "back": "They may cause detachment from the body, emotions, memory, surroundings, time, or place.",
+    "id": 242,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "Why is the reported name of an illicit product uncertain?",
+    "back": "Products sold under familiar names may contain another substance and may have highly variable potency.",
+    "id": 243,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What is the acute-care priority for hallucinogen or dissociative intoxication?",
+    "back": "Safety: assess the environment, vital signs, consciousness, injuries, and urgent medical or psychiatric risks.",
+    "id": 244,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "How should clinicians communicate with a frightened, paranoid person?",
+    "back": "Speak slowly, avoid sudden movements, explain actions, acknowledge distress, and orient the person to the present.",
+    "id": 245,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "Why are standard toxicology screens limited for these exposures?",
+    "back": "Many hallucinogens and newer psychoactive substances are not detected, and results may not explain current symptoms.",
+    "id": 246,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What is hallucinogen persisting perception disorder?",
+    "back": "It is recurrent visual symptoms after intoxication, such as trails, flashes, halos, visual snow, or altered size perception.",
+    "id": 247,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What can worsen persistent perceptual symptoms?",
+    "back": "Stress, sleep loss, cannabis, and other substance use may worsen persistent visual symptoms.",
+    "id": 248,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What alternative causes should be considered when symptoms do not fit the exposure history?",
+    "back": "Consider delirium, hypoglycemia, infection, head injury, seizures, stroke, medication toxicity, and psychiatric illness.",
+    "id": 249,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "When is urgent specialist involvement appropriate during intoxication?",
+    "back": "Seek emergency, psychiatric, or toxicology help for severe agitation, psychosis, hyperthermia, seizures, trauma, reduced consciousness, or uncertain exposure.",
+    "id": 250,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What is the preferred approach before physical restraint?",
+    "back": "Use verbal de-escalation when safe because restraint can increase fear, struggle, overheating, and injury risk.",
+    "id": 251,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What symptoms after repeated nitrous oxide use need prompt review?",
+    "back": "Numbness, tingling, weakness, unsteady walking, falls, or bladder changes can signal nerve injury.",
+    "id": 252,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What urinary symptoms after repeated ketamine exposure need assessment?",
+    "back": "Frequency, urgency, urinary pain, blood in urine, or pelvic pain may indicate urinary tract injury.",
+    "id": 253,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What behavioral treatments may support recovery?",
+    "back": "Cognitive behavioral therapy, contingency management, trauma-informed therapy, peer support, family involvement chosen by the person, and community services may help.",
+    "id": 254,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What does harm reduction mean in this chapter?",
+    "back": "It means reducing preventable injury while continuing to offer treatment; it does not mean approving unsafe use.",
+    "id": 255,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What return precautions should be given after urgent care or emergency discharge?",
+    "back": "Seek immediate help for worsening confusion, fever, chest pain, breathing problems, seizures, weakness, persistent vomiting, suicidal thoughts, or unsafe behavior.",
+    "id": 256,
+    "chapter": 16,
+    "domain": "hallucinogens"
+  },
+  {
+    "front": "What are inhalants?",
+    "back": "Volatile chemicals whose vapors are breathed in to cause a rapid change in consciousness.",
+    "id": 257,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "Why is inhaling vapors from a bag especially dangerous?",
+    "back": "It adds suffocation and carbon dioxide retention risks to the chemical's toxic effects.",
+    "id": 258,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What acute effects can occur with inhalant intoxication?",
+    "back": "Effects can include euphoria, dizziness, disinhibition, slurred speech, poor coordination, drowsiness, and altered judgment.",
+    "id": 259,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What is sudden sniffing death?",
+    "back": "A fatal arrhythmia that may occur when volatile hydrocarbon exposure combines with stress, exertion, or startling.",
+    "id": 260,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What long-term problems can toluene exposure cause?",
+    "back": "It can cause cognitive slowing, tremor, gait problems, hearing changes, neuropathy, and kidney-related electrolyte or acid-base abnormalities.",
+    "id": 261,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "How can repeated nitrous oxide use affect the nervous system?",
+    "back": "It can disrupt vitamin B12 activity and cause myelopathy, neuropathy, numbness, weakness, gait problems, or bladder dysfunction.",
+    "id": 262,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What complication of nitrite use reduces blood oxygen carrying capacity?",
+    "back": "Methemoglobinemia, a condition in which blood carries oxygen poorly.",
+    "id": 263,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What are emerging psychoactive substances?",
+    "back": "Newer or newly marketed drugs that may be sold as legal, herbal, research, or collectible products.",
+    "id": 264,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "Why are package claims unreliable for emerging psychoactive substances?",
+    "back": "Products may contain unexpected drugs, multiple drugs, older drugs, or strengths different from the label.",
+    "id": 265,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What serious effects can synthetic cannabinoids cause?",
+    "back": "They can cause agitation, psychosis, seizures, vomiting, chest pain, kidney injury, or severe sedation.",
+    "id": 266,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "How should acute emerging-substance toxicity be managed when the product is unknown?",
+    "back": "Treat the person's toxidrome, symptoms, and immediate risks rather than relying on the package claim.",
+    "id": 267,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What information should be gathered after a person is medically stable?",
+    "back": "Ask about substance, route, amount, timing, pattern, co-use, source, new batches, and use in bags or enclosed spaces.",
+    "id": 268,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "Why can a negative routine drug screen be misleading?",
+    "back": "Standard panels often do not detect inhalants or many emerging psychoactive substances, so a negative result does not rule out intoxication.",
+    "id": 269,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "When may an ECG be needed after inhalant or emerging-substance exposure?",
+    "back": "Consider it with palpitations, syncope, chest pain, significant solvent exposure, or stimulant-like toxicity.",
+    "id": 270,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What emergency findings after substance exposure require urgent escalation?",
+    "back": "Examples include unconsciousness, persistent confusion, seizure, breathing difficulty, chest pain, fainting, cyanosis, collapse, or severe weakness.",
+    "id": 271,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What are key harm-reduction messages for a person who continues using inhalants?",
+    "back": "Avoid using alone, bags, enclosed spaces, flames, driving, swimming, heat, exertion, and mixing substances. Call for help early.",
+    "id": 272,
+    "chapter": 17,
+    "domain": "emerging_substances"
+  },
+  {
+    "front": "What is the central clinical concern in behavioral addictions?",
+    "back": "Impaired control over a repeated behavior that continues despite clear harm or significant distress.",
+    "id": 273,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "Which behavioral addiction has the clearest formal diagnostic status in major diagnostic systems?",
+    "back": "Gambling disorder.",
+    "id": 274,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What does chasing losses mean?",
+    "back": "Gambling again to try to recover money already lost. It can rapidly worsen debt and crisis.",
+    "id": 275,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What features should be assessed when evaluating gambling-related harm?",
+    "back": "Frequency, time and money spent, urges, unsuccessful attempts to stop, triggers, concealment, debt, functional impact, and safety.",
+    "id": 276,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What distinguishes gaming disorder from heavy gaming alone?",
+    "back": "Gaming disorder includes impaired control, priority over other activities, continued play despite harm, and significant impairment or distress.",
+    "id": 277,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "Why is family concern alone insufficient to diagnose gaming disorder in a young person?",
+    "back": "Assessment must also consider the young person's functioning, perspective, privacy rights, loss of control, and evidence of harm.",
+    "id": 278,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What respectful language can clinicians use for behavioral addictions?",
+    "back": "Use person-first phrases, such as a person with gambling disorder or a person struggling to control online spending.",
+    "id": 279,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What co-occurring conditions should be assessed in behavioral addictions?",
+    "back": "Assess substance use, depression, anxiety, trauma symptoms, attention difficulties, bipolar symptoms, sleep problems, and suicide risk.",
+    "id": 280,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "Which symptoms raise concern that excessive spending or gambling may occur during mania or hypomania?",
+    "back": "Elevated or irritable mood, decreased need for sleep, increased energy, pressured speech, grandiosity, and other marked behavioral changes.",
+    "id": 281,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "How do compulsions in obsessive-compulsive disorder often differ from reward-seeking behavioral addictions?",
+    "back": "Compulsions are commonly performed to reduce anxiety from intrusive thoughts, whereas behavioral addictions may seek reward, excitement, relief, or escape.",
+    "id": 282,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What is a key principle of motivational interviewing for behavioral addictions?",
+    "back": "Explore the person's own reasons for change and ambivalence without arguing, shaming, or demanding promises.",
+    "id": 283,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "How can cognitive behavioral therapy help with gambling disorder?",
+    "back": "It can identify triggers, challenge distorted beliefs, build coping skills, improve emotional regulation, and plan for high-risk situations.",
+    "id": 284,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "Name two practical gambling harm-reduction measures.",
+    "back": "Examples include self-exclusion, gambling transaction blocks, removing gambling apps, cancelling marketing messages, and seeking debt advice.",
+    "id": 285,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What should a written plan for problematic gaming or digital use include?",
+    "back": "It should protect sleep, meals, work or school, movement, social contact, device-free periods, and alternatives for urges.",
+    "id": 286,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "How should clinicians frame a lapse during recovery?",
+    "back": "A lapse does not erase progress. It signals that triggers, access barriers, supports, or the recovery plan may need strengthening.",
+    "id": 287,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "When is urgent escalation needed for behavioral addiction-related harm?",
+    "back": "Urgent help is needed for immediate suicide risk, acute mania or psychosis, severe intoxication, violence, safeguarding concerns, or serious housing and financial crisis.",
+    "id": 288,
+    "chapter": 18,
+    "domain": "behavioral_addictions"
+  },
+  {
+    "front": "What are co-occurring mental health conditions?",
+    "back": "Mental health conditions present alongside a substance use disorder. Either condition can begin first and each can affect the other.",
+    "id": 289,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "Why is symptom timing important during assessment?",
+    "back": "It helps distinguish possible intoxication or withdrawal effects from an independent mental health condition, while recognizing that uncertainty may remain early on.",
+    "id": 290,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What substance history should be included in a co-occurring conditions assessment?",
+    "back": "Ask about all substances, amount, frequency, route, last use, reduced-use periods, withdrawal, overdose history, past treatment, and substance mixing.",
+    "id": 291,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "Why is mixing alcohol or sedatives with opioids especially concerning?",
+    "back": "Combining these substances increases sedation and overdose risk. Assessment and harm-reduction planning should address this directly.",
+    "id": 292,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What does a positive mental health screening result mean?",
+    "back": "It should lead to a clinical conversation about severity, impairment, safety, and context. It does not establish a diagnosis by itself.",
+    "id": 293,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "Why does a negative screening result not always rule out a condition?",
+    "back": "A person may be frightened, intoxicated, cognitively impaired, or not ready to disclose symptoms during screening.",
+    "id": 294,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What immediate safety topics belong in every assessment?",
+    "back": "Ask directly about suicide, self-harm, harm to others, overdose, exploitation, violence, and safeguarding concerns.",
+    "id": 295,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "When is urgent escalation needed?",
+    "back": "Urgently escalate for suicide plan or intent, inability to maintain immediate safety, severe intoxication or withdrawal, delirium, dangerous psychosis, markedly impairing mania, or suspected overdose.",
+    "id": 296,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What is integrated care?",
+    "back": "A coordinated approach that addresses substance use, mental health, physical health, housing, and social needs together.",
+    "id": 297,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What is the goal of motivational interviewing?",
+    "back": "It helps a person explore their own reasons for change when they feel uncertain about reducing substance-related harm.",
+    "id": 298,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "How should trauma-related symptoms be approached during an unstable crisis?",
+    "back": "Prioritize safety, stabilization, sleep, coping skills, and harm reduction. Detailed trauma processing may be considered later when appropriate and safe.",
+    "id": 299,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What factors should guide medication decisions for co-occurring conditions?",
+    "back": "Consider past response, current substances, overdose risk, interactions, pregnancy status, physical health, safe use, preferences, and follow-up.",
+    "id": 300,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "Why should prescribed psychiatric medication not be stopped suddenly without guidance?",
+    "back": "Abrupt changes can worsen symptoms or cause withdrawal effects. A qualified prescriber should guide medication changes.",
+    "id": 301,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What should a practical safety plan include?",
+    "back": "Include warning signs, coping actions, supportive contacts, crisis numbers, safer places, reduced access to means, and emergency-help instructions.",
+    "id": 302,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "Why is risk often higher during transitions?",
+    "back": "Risk can rise after discharge, release from custody, housing changes, bereavement, separation, or interruption of medication and support.",
+    "id": 303,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "How should relapse or symptom recurrence be addressed?",
+    "back": "Use it as an opportunity to review triggers and unmet needs, adjust the plan, strengthen support, and reconnect the person with care without blame.",
+    "id": 304,
+    "chapter": 19,
+    "domain": "dual_diagnosis"
+  },
+  {
+    "front": "What does medical comorbidity mean?",
+    "back": "It means one or more health conditions are present in addition to the main condition being treated.",
+    "id": 305,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What is integrated care?",
+    "back": "It coordinates addiction treatment, physical health care, mental health support, and social services around one person-centered plan.",
+    "id": 306,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What is diagnostic overshadowing?",
+    "back": "It is wrongly assuming a symptom is caused by substance use and missing another medical emergency or condition.",
+    "id": 307,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Why should chest pain be assessed in a person who may be intoxicated or withdrawing?",
+    "back": "Chest pain can reflect serious medical disease and should not automatically be attributed to substance use, anxiety, or withdrawal.",
+    "id": 308,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What is medication reconciliation?",
+    "back": "It is a structured review of all medicines, using the person's report, records, pharmacy data, discharge summaries, and brought medicines.",
+    "id": 309,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Which medicine groups should be specifically reviewed for sedation and interaction risks?",
+    "back": "Review benzodiazepines, sleep medicines, gabapentinoids, muscle relaxants, opioid analgesics, and psychiatric medicines.",
+    "id": 310,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Why is opioid use riskier in people with sleep apnea or chronic lung disease?",
+    "back": "Opioids and other sedating substances can suppress breathing, increasing the risk of respiratory depression and overdose.",
+    "id": 311,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What are key signs of suspected opioid overdose?",
+    "back": "Unusual drowsiness, inability to awaken, slow or difficult breathing, and blue or gray lips require emergency action.",
+    "id": 312,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What immediate actions are appropriate for suspected opioid overdose?",
+    "back": "Call emergency services immediately and use naloxone if available, following local training and guidance.",
+    "id": 313,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Should established medication treatment for substance use disorder be stopped abruptly during hospitalization?",
+    "back": "No. Continue it whenever clinically possible and coordinate adjustments, because sudden interruption can cause withdrawal and loss of trust.",
+    "id": 314,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What makes pain management multimodal?",
+    "back": "It combines approaches such as physical therapy, movement, sleep support, psychological care, non-opioid medicines, procedures, and referrals.",
+    "id": 315,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What are useful functional goals for chronic pain care?",
+    "back": "Goals can include walking to the shop, sleeping through the night, or returning to important work tasks.",
+    "id": 316,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "What is a warm handoff after hospital discharge?",
+    "back": "It means the receiving service knows the person is coming and has an appointment or clear contact plan.",
+    "id": 317,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Which symptoms can indicate serious infection in a person who injects drugs?",
+    "back": "Fever, a new heart murmur, persistent shortness of breath, painful injection-site swelling, or rapidly spreading skin infection need prompt assessment.",
+    "id": 318,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Why should vaccination, sexual health care, and cancer screening be offered in addiction care?",
+    "back": "They are routine parts of whole-person preventive care and should not be conditional on abstinence.",
+    "id": 319,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "How does person-first, nonjudgmental language improve safety?",
+    "back": "It supports trust, encourages honest disclosure, improves continuity, and makes people more likely to seek care when symptoms worsen.",
+    "id": 320,
+    "chapter": 20,
+    "domain": "medical_comorbidity"
+  },
+  {
+    "front": "Why is adolescence a period of increased substance-related vulnerability?",
+    "back": "Brain systems involved in planning, impulse control, reward, and emotional regulation are still developing. Early repeated use can increase later substance-related problems.",
+    "id": 321,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "How should clinicians describe addiction in adolescents?",
+    "back": "As a treatable health condition involving difficult-to-control use despite harm, not a moral failure or lack of willpower.",
+    "id": 322,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What are common reasons an adolescent may use substances?",
+    "back": "Reasons can include curiosity, peer influence, stress, anxiety, sadness, trauma-related symptoms, pain, sleep problems, or excitement.",
+    "id": 323,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "Why are pills obtained from informal sources especially risky?",
+    "back": "Their contents may be unknown. A pill from a friend, social media contact, or informal source cannot be assumed to match its label.",
+    "id": 324,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "Do falling grades and secrecy prove substance use?",
+    "back": "No. They may be warning signs, but depression, anxiety, trauma, bullying, learning difficulties, and family stress can also cause these changes.",
+    "id": 325,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What confidentiality discussion should occur before adolescent substance assessment?",
+    "back": "Explain what will remain private and what must be shared for safety, such as immediate serious harm, abuse, or neglect.",
+    "id": 326,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What substance-use pattern details should be assessed?",
+    "back": "Ask about onset, frequency, amount, route, source, use alone, cravings, tolerance, withdrawal, attempts to cut down, and consequences.",
+    "id": 327,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "Which overdose signs require emergency evaluation?",
+    "back": "Difficulty waking, slow or irregular breathing, blue or gray lips, seizure, severe confusion, or chest pain require emergency evaluation.",
+    "id": 328,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "Which co-occurring concerns should be assessed with adolescent substance use?",
+    "back": "Assess mood, anxiety, sleep, trauma exposure, psychotic symptoms, attention problems, eating patterns, self-harm, and suicide risk.",
+    "id": 329,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What is the core purpose of motivational interviewing with adolescents?",
+    "back": "It respects autonomy while helping the young person explore how substance use fits with their own goals and reasons for change.",
+    "id": 330,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What can a brief intervention include for lower-risk adolescent substance use?",
+    "back": "It can include clear risk feedback, a collaborative goal, refusal skills, practical safety steps, and a follow-up plan.",
+    "id": 331,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "How should a lapse be addressed during treatment?",
+    "back": "Review it as information about triggers or missing support, not as proof that treatment has failed.",
+    "id": 332,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "When can medication require urgent clinical advice in adolescent substance care?",
+    "back": "Suspected withdrawal after regular alcohol, benzodiazepine, or other sedative use can be dangerous and needs urgent clinical advice.",
+    "id": 333,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "What is a practical driving-safety intervention for adolescents who may encounter substances?",
+    "back": "Make a ride plan before events, offer a no-questions-asked pickup, use seat belts, and avoid impaired drivers.",
+    "id": 334,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "How should progress in adolescent substance treatment be measured?",
+    "back": "Measure safety, functioning, and engagement rather than perfection. Youth-centered care supports recovery while addressing co-occurring needs.",
+    "id": 335,
+    "chapter": 21,
+    "domain": "adolescents"
+  },
+  {
+    "front": "Can substance use disorder begin for the first time in later life?",
+    "back": "Yes. It can begin later in life, continue from earlier years, or return after a long period without use.",
+    "id": 336,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why is person-first language important when discussing addiction in older adults?",
+    "back": "It treats addiction as a health condition, reduces shame, and supports respectful care.",
+    "id": 337,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What is polypharmacy?",
+    "back": "Polypharmacy means using multiple medicines. It can increase the risk of harmful interactions, especially with alcohol or sedatives.",
+    "id": 338,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why may substance effects be stronger in older adults?",
+    "back": "Changes in body water, body fat, liver function, and kidney function can alter drug distribution, processing, and clearance.",
+    "id": 339,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What substance-related clues may be mistaken for normal aging?",
+    "back": "Falls, confusion, sleep changes, poor nutrition, missed appointments, early refill requests, and social withdrawal can be clues but need broad assessment.",
+    "id": 340,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What should a substance use assessment ask about besides alcohol?",
+    "back": "Ask about prescribed medicines, over-the-counter products, supplements, nicotine, cannabis, and substances obtained informally.",
+    "id": 341,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why should clinicians ask specifically about borrowed medicines?",
+    "back": "People may not consider borrowed sleep tablets or extra pain medicine to be substance use, yet these can create serious risks.",
+    "id": 342,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What should be reviewed when assessing a person's substance use pattern?",
+    "back": "Review onset, amount, frequency, route, timing, mixing, cravings, tolerance, withdrawal, attempts to cut down, and health consequences.",
+    "id": 343,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why should alcohol or sedatives not be stopped suddenly after regular use?",
+    "back": "Withdrawal can be dangerous. Prompt medical guidance is needed to assess risk and plan supervised care when appropriate.",
+    "id": 344,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What else can cause acute confusion in an older adult?",
+    "back": "Delirium from infection, dehydration, metabolic illness, head injury, medication adverse effects, or other urgent conditions may cause confusion.",
+    "id": 345,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Which signs suggest a possible overdose emergency?",
+    "back": "Slow or irregular breathing, inability to wake, blue or gray lips, severe confusion, or collapse require emergency action.",
+    "id": 346,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "What is harm reduction in care for older adults?",
+    "back": "Harm reduction lowers immediate risk while continuing support, such as avoiding alcohol with sedatives or arranging safer transportation.",
+    "id": 347,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "How can family members support recovery while respecting autonomy?",
+    "back": "With consent, they can help with appointments, transport, meals, observations, and social connection while the person remains central to decisions.",
+    "id": 348,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why is care coordination useful for older adults with substance-related harm?",
+    "back": "Communication among prescribers, pharmacists, mental health, addiction, pain, and home support services can reduce errors and duplicate treatment.",
+    "id": 349,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "How should a lapse be addressed in recovery?",
+    "back": "Review contributing factors, update the plan, and increase support. A lapse does not erase progress or end the need for care.",
+    "id": 350,
+    "chapter": 22,
+    "domain": "older_adults"
+  },
+  {
+    "front": "Why is universal substance-use screening recommended during pregnancy and postpartum care?",
+    "back": "Using the same respectful, validated approach for everyone reduces bias and helps identify needs early.",
+    "id": 351,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What information should a substance-use assessment include during pregnancy?",
+    "back": "Ask about substances, medicines, amount, frequency, route, last use, cravings, withdrawal, overdoses, mixing, and the reason for use.",
+    "id": 352,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "Why is a positive toxicology result not enough to diagnose substance use disorder?",
+    "back": "A test may be false, incomplete, or hard to interpret. It cannot explain clinical needs or parenting ability.",
+    "id": 353,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What should be discussed before biologic testing for substance use?",
+    "back": "Explain the clinical purpose, test limits, who may see results, possible reporting consequences, and obtain consent according to local policy and law.",
+    "id": 354,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "Which overdose signs require emergency action?",
+    "back": "Slow or absent breathing, inability to wake, blue or gray lips, seizure, chest pain, severe confusion, or suspected overdose require emergency care.",
+    "id": 355,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "Why should a pregnant person not independently stop opioids, alcohol, benzodiazepines, or other sedatives after regular use?",
+    "back": "Sudden withdrawal can cause serious illness. Changes should be made promptly with qualified obstetric and prescribing clinicians.",
+    "id": 356,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What are established medication treatment options for opioid use disorder during pregnancy?",
+    "back": "Methadone and buprenorphine are established options when managed by qualified clinicians as part of individualized care.",
+    "id": 357,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "How should a return to substance use be addressed during pregnancy or postpartum?",
+    "back": "Treat it as a reason to reassess cravings, withdrawal, medical needs, housing, safety, and treatment adequacy, not as grounds for punishment or discharge.",
+    "id": 358,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What makes combining opioids with alcohol or benzodiazepines dangerous?",
+    "back": "These substances can combine to slow or stop breathing, increasing the risk of overdose.",
+    "id": 359,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What is neonatal opioid withdrawal syndrome?",
+    "back": "It is a treatable condition that may occur after prenatal opioid exposure and should be anticipated with newborn observation and care planning.",
+    "id": 360,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What supportive newborn care practices may help regulation and bonding?",
+    "back": "Quiet surroundings, responsive feeding when appropriate, skin-to-skin contact when safe, and rooming-in when available can help.",
+    "id": 361,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "Why is overdose risk elevated after birth for some people with opioid use disorder?",
+    "back": "Tolerance may decrease after less use, while sleep loss, pain, mood changes, and disrupted treatment access can increase return-to-use risk.",
+    "id": 362,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What should a postpartum safety plan include?",
+    "back": "Include follow-up care, a craving or return-to-use contact, crisis contacts, transport, child-care support, and a sleep plan.",
+    "id": 363,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "How should breastfeeding decisions be made when substance use or treatment is involved?",
+    "back": "Individualize the decision with coordinated obstetric, pediatric, lactation, and addiction guidance rather than using blanket rules.",
+    "id": 364,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What is a warm handoff in postpartum substance-use care?",
+    "back": "It is a planned connection to continuing treatment and support so care remains accessible after discharge.",
+    "id": 365,
+    "chapter": 23,
+    "domain": "pregnancy"
+  },
+  {
+    "front": "What does sex assigned at birth mean?",
+    "back": "It is a classification made at birth, often based on anatomy.",
+    "id": 366,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What is gender identity?",
+    "back": "A person's internal sense of their gender, which may be woman, man, both, neither, or another gender.",
+    "id": 367,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "Why should clinicians avoid assuming identity predicts sexual practices or anatomy?",
+    "back": "Identity does not determine anatomy, partners, fertility goals, sexual practices, substance use, or health risks. Ask respectfully when information is needed.",
+    "id": 368,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What is minority stress?",
+    "back": "The extra strain from stigma, discrimination, rejection, violence, exclusion, and anticipating these experiences.",
+    "id": 369,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "Does sexual orientation or gender identity cause substance use disorder?",
+    "back": "No. Health risks may increase because of exposure to harm, exclusion, barriers to care, and ordinary life stressors.",
+    "id": 370,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "How should substance use screening be offered?",
+    "back": "Screen adults and adolescents when developmentally appropriate using a validated approach, rather than targeting people based on identity or appearance.",
+    "id": 371,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What information helps assess substance use severity?",
+    "back": "Ask about amount, frequency, route, last use, cravings, attempts to cut down, withdrawal, overdose, mixing, and consequences.",
+    "id": 372,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "Can a positive toxicology test diagnose substance use disorder by itself?",
+    "back": "No. Toxicology cannot determine consent, parenting ability, relationship safety, or the severity of a substance use disorder.",
+    "id": 373,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "When may a transgender man need cervical screening?",
+    "back": "When he has a cervix and screening is clinically indicated.",
+    "id": 374,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What should guide sexual health testing and prevention discussions?",
+    "back": "Practices, anatomy, local infection patterns, exposure risks, and patient preferences should guide the discussion.",
+    "id": 375,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "Why is confidentiality a clinical safety issue for sexual and gender minority patients?",
+    "back": "Disclosure of sexual orientation or transgender status can create real social or legal risk in some settings.",
+    "id": 376,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What is trauma-informed care?",
+    "back": "Care that recognizes how past harm can affect trust and control, offers choice, explains steps, and avoids unnecessary exposure or questioning.",
+    "id": 377,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "How should a return to opioid use be handled?",
+    "back": "Use it for a clinical review of cravings, withdrawal, treatment access, trauma, housing, and co-occurring conditions, not shame or discharge.",
+    "id": 378,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What are key overdose prevention messages for opioid use?",
+    "back": "Avoid using alone, avoid mixing opioids with alcohol or sedatives, recognize unresponsiveness and slow breathing, and seek opioid reversal medicine when available.",
+    "id": 379,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What makes consent valid when substances are involved?",
+    "back": "Consent must be voluntary and ongoing. It cannot be assumed from an app meeting, prior substance use, or a relationship.",
+    "id": 380,
+    "chapter": 24,
+    "domain": "gender_health"
+  },
+  {
+    "front": "What is trauma-informed care?",
+    "back": "Care that recognizes trauma is common and seeks to reduce further harm through safety, trust, choice, collaboration, and respect.",
+    "id": 381,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Does a trauma history mean a person will develop a substance use disorder?",
+    "back": "No. Trauma can increase risk, but people respond differently and many recover with support, relationships, and practical safety.",
+    "id": 382,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Why should clinicians ask a companion to leave for part of a visit?",
+    "back": "Private time allows safer, routine questions about safety and substance use, especially when a companion may be controlling.",
+    "id": 383,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What should be explained before discussing violence?",
+    "back": "The limits of confidentiality, including applicable reporting duties for child abuse, vulnerable adults, serious threats, or injuries.",
+    "id": 384,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What are common PTSD symptoms?",
+    "back": "Unwanted memories, nightmares, flashbacks, avoidance, hypervigilance, irritability, guilt, numbness, poor concentration, and sleep disturbance.",
+    "id": 385,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "How should trauma symptoms be assessed?",
+    "back": "Ask gently about current symptoms, functioning, mental health, and safety without forcing the person to recount trauma details.",
+    "id": 386,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What may suggest dissociation during assessment?",
+    "back": "Descriptions of losing time, feeling unreal, or becoming disconnected from surroundings may indicate dissociation and need thoughtful assessment.",
+    "id": 387,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What documentation language is preferred after a violence disclosure?",
+    "back": "Document objective findings and the patient's own words accurately. Avoid blame-implying language such as saying the patient claims violence occurred.",
+    "id": 388,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Which overdose signs require immediate escalation?",
+    "back": "Suspected overdose, slow or absent breathing, severe confusion, seizure, or unconsciousness require emergency action and close supervision.",
+    "id": 389,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Why can alcohol or sedative withdrawal require urgent assessment?",
+    "back": "Withdrawal can be dangerous, so people with heavy or dependent use should not be advised to stop abruptly without clinical evaluation.",
+    "id": 390,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What can an individualized safety plan include?",
+    "back": "It can include a safe contact, emergency numbers, documents, transport, a code word, a packed bag, and safer ways to contact services.",
+    "id": 391,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What is a warm referral?",
+    "back": "A clinician contacts a support service with the patient present, which may be more useful than simply providing a phone number.",
+    "id": 392,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Why should clinicians ask about safe communication methods?",
+    "back": "Texts, portals, pharmacy notices, voicemail, and records can reveal care when a patient is monitored or controlled.",
+    "id": 393,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "Why is couples therapy unsafe during ongoing coercive control?",
+    "back": "Joint sessions can increase danger or give the person causing harm information that can be used for retaliation.",
+    "id": 394,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "How should clinicians frame substance use after trauma?",
+    "back": "Substances may offer short-term relief from distress while increasing risks such as dependence, withdrawal, overdose, injuries, and worsening sleep or mood.",
+    "id": 395,
+    "chapter": 25,
+    "domain": "trauma"
+  },
+  {
+    "front": "What does a family systems approach examine in substance use care?",
+    "back": "It examines how each person is affected, which patterns maintain harm, existing strengths, and changes that can improve recovery and safety.",
+    "id": 396,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "Does family distress prove that a family caused addiction?",
+    "back": "No. Substance use disorders arise from interacting biological, psychological, social, and environmental factors. Blame is clinically unhelpful.",
+    "id": 397,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What is accommodation in a family affected by substance use?",
+    "back": "It describes actions that arise from concern but may hide consequences, exhaust caregivers, or make clear limits harder to maintain.",
+    "id": 398,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "Why should clinicians avoid labeling a family member as codependent?",
+    "back": "Describing specific behaviors and their effects is more useful and less stigmatizing than applying a broad label.",
+    "id": 399,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What consent practice supports appropriate family involvement?",
+    "back": "Ask privately whom the person wants involved, specify what may be shared, and revisit consent as circumstances change.",
+    "id": 400,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "Can a clinician listen to caregiver concerns without disclosing protected information?",
+    "back": "Yes. The clinician can receive collateral information, provide general safety education, and offer resources while protecting confidentiality.",
+    "id": 401,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What household risks should be assessed in family-focused substance use care?",
+    "back": "Assess conflict, threats, property damage, financial strain, impaired driving, missed parenting tasks, medication access, and housing or food insecurity.",
+    "id": 402,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "When should joint couples or family sessions be avoided?",
+    "back": "Avoid them when violence, coercive control, or fear makes joint discussion unsafe. Assess safety privately instead.",
+    "id": 403,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What are common signs of caregiver strain?",
+    "back": "Signs include sleep loss, panic, depressed mood, missed work, social isolation, physical symptoms, constant checking, hopelessness, or thoughts of self-harm.",
+    "id": 404,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What makes a family boundary effective?",
+    "back": "It is specific, realistic, safe to carry out, and states what the family member will do to protect wellbeing.",
+    "id": 405,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What should be assessed before a boundary could result in eviction or separation?",
+    "back": "Assess risks of withdrawal, overdose, homelessness, violence, and loss of essential care, then link needed supports.",
+    "id": 406,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What should a child safety plan identify?",
+    "back": "It should identify safe pickup, a temporary place to stay, trusted adults, and who may receive information from the school.",
+    "id": 407,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What should children not be asked to do during unsafe substance-related episodes?",
+    "back": "They should not supervise intoxicated adults, hide substances, manage adult conflict, or keep dangerous secrets.",
+    "id": 408,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What are key warning signs of a possible opioid overdose?",
+    "back": "Warning signs include inability to wake, slow or absent breathing, blue or gray lips, choking sounds, and pinpoint pupils.",
+    "id": 409,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "How should a return to use be addressed in a family care plan?",
+    "back": "Treat it as a signal to reassess risk, increase support, and revise the safety and treatment plan rather than punish the person.",
+    "id": 410,
+    "chapter": 26,
+    "domain": "family_systems"
+  },
+  {
+    "front": "What does health equity mean in clinical care?",
+    "back": "Giving each person a fair opportunity to attain their best possible health by identifying and reducing unfair barriers.",
+    "id": 411,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "How does cultural humility differ from cultural competence?",
+    "back": "Cultural humility is lifelong self-reflection, respectful curiosity, and shared decision making rather than mastery of another group's culture.",
+    "id": 412,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What language should clinicians use when discussing substance use disorders?",
+    "back": "Use person-first, nonjudgmental language that fits the patient's preferences, such as person with opioid use disorder.",
+    "id": 413,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "Why should screening for substance use be applied consistently?",
+    "back": "Consistent screening reduces assumptions based on appearance, race, neighborhood, pregnancy, insurance, or past diagnoses.",
+    "id": 414,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What should be explained before substance use screening or toxicology testing?",
+    "back": "Explain the purpose, privacy limits, possible consequences, and how results will be used.",
+    "id": 415,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "When is a qualified medical interpreter needed?",
+    "back": "Offer one whenever language is a barrier, especially for sensitive health information. Do not use children, relatives, friends, or untrained staff.",
+    "id": 416,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What are core elements of trauma-informed care?",
+    "back": "Physical and emotional safety, choice, collaboration, trustworthiness, and empowerment.",
+    "id": 417,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "Can a toxicology test alone diagnose a substance use disorder?",
+    "back": "No. Diagnosis requires established clinical criteria and a full history; testing alone cannot establish impairment, intent, or diagnosis.",
+    "id": 418,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What social needs should be included in substance use assessment?",
+    "back": "Ask about housing, transportation, food, insurance, safety, child care, telephone access, identification, and medication storage.",
+    "id": 419,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What is shared decision making in addiction care?",
+    "back": "Discuss benefits, burdens, alternatives, and next steps, then ask which outcome matters most to the patient now.",
+    "id": 420,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What is a warm handoff?",
+    "back": "A direct connection to another service while the patient is present, made with the patient's permission.",
+    "id": 421,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What is harm reduction?",
+    "back": "A practical approach that reduces injury and death whether or not a person is ready to stop using substances.",
+    "id": 422,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What are signs of possible opioid overdose?",
+    "back": "Unresponsiveness, slow or absent breathing, blue or gray lips, gurgling sounds, or pinpoint pupils.",
+    "id": 423,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "Which withdrawal symptoms require urgent medical assessment?",
+    "back": "Confusion, hallucinations, seizures, severe tremor, persistent vomiting, fever, marked agitation, or unstable vital signs.",
+    "id": 424,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "How should clinicians respond when a patient leaves before recommended care is complete?",
+    "back": "Offer harm reduction supplies and a clear return pathway instead of treating the departure as noncompliance.",
+    "id": 425,
+    "chapter": 27,
+    "domain": "health_equity"
+  },
+  {
+    "front": "What are the three medication options named for opioid use disorder?",
+    "back": "Buprenorphine, methadone, and extended-release naltrexone when available and appropriate.",
+    "id": 426,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Why can starting naltrexone too soon after opioid use be dangerous?",
+    "back": "It can trigger severe withdrawal, so recent opioid exposure and an adequate opioid-free period must be assessed.",
+    "id": 427,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What are two key benefits of buprenorphine and methadone for opioid use disorder?",
+    "back": "They reduce withdrawal and cravings and are associated with lower overdose risk while treatment continues.",
+    "id": 428,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Should medication for opioid use disorder be stopped automatically after continued substance use?",
+    "back": "No. Reassess safety, barriers, and the treatment plan rather than automatically stopping care.",
+    "id": 429,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What medication options may be considered for alcohol use disorder?",
+    "back": "Naltrexone, acamprosate, and disulfiram may be considered after individualized assessment.",
+    "id": 430,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What clinical factors matter when considering acamprosate?",
+    "back": "Kidney function and whether the person can take the medication regularly.",
+    "id": 431,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What special risk requires informed consent and reliable follow-up with disulfiram?",
+    "back": "Disulfiram can cause a serious reaction if alcohol is consumed.",
+    "id": 432,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Why is alcohol withdrawal management alone not sufficient treatment?",
+    "back": "People may still have cravings or return to drinking without ongoing medication assessment and support.",
+    "id": 433,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Which medications can improve quit rates for tobacco use disorder?",
+    "back": "Nicotine replacement, varenicline, and bupropion when clinically appropriate.",
+    "id": 434,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Is there a broadly approved primary medication treatment for stimulant or cannabis use disorder?",
+    "back": "No. Behavioral treatments, contingency management, and treatment of coexisting symptoms remain important care options.",
+    "id": 435,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What is contingency management?",
+    "back": "A behavioral approach using small planned rewards to reinforce health-related behaviors, such as attending treatment or providing stimulant-free samples.",
+    "id": 436,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "How should toxicology testing be used in treatment?",
+    "back": "As clinical information with known limits, not as proof of failure or an automatic reason to end care.",
+    "id": 437,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What overdose prevention resources should be offered to people with opioid use disorder?",
+    "back": "Naloxone and overdose education, including instruction for trusted supporters when possible.",
+    "id": 438,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "Which symptoms suggest severe alcohol or sedative withdrawal needing urgent evaluation?",
+    "back": "Hallucinations, seizures, delirium, fever, severe tremor, persistent vomiting, marked agitation, or unstable vital signs.",
+    "id": 439,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What makes a treatment handoff warm rather than passive?",
+    "back": "Confirming the prescriber, medication access, follow-up time, and plan for missed doses or problems before departure.",
+    "id": 440,
+    "chapter": 28,
+    "domain": "pharmacotherapy"
+  },
+  {
+    "front": "What does recovery-oriented treatment emphasize?",
+    "back": "The person's own goals, strengths, safety, choices, and right to change goals over time.",
+    "id": 441,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is psychosocial treatment for substance use disorders?",
+    "back": "Structured care that addresses thoughts, emotions, behavior, relationships, practical needs, culture, and community.",
+    "id": 442,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "How should clinicians respond after a return to use?",
+    "back": "Reassess stressors, withdrawal, cravings, pain, trauma, and barriers; update the plan and re-engage without punishment.",
+    "id": 443,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is recovery capital?",
+    "back": "Resources that support recovery, including housing, income, health care, supportive relationships, skills, identity, culture, and meaningful roles.",
+    "id": 444,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is the central communication style of motivational interviewing?",
+    "back": "A respectful, collaborative conversation that explores ambivalence and elicits the person's own reasons for change.",
+    "id": 445,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What links does cognitive behavioral therapy help a person identify?",
+    "back": "Links among situations, thoughts, feelings, cravings, and actions, followed by practice of alternative coping skills.",
+    "id": 446,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is contingency management?",
+    "back": "A structured behavioral treatment using planned rewards for agreed health behaviors, with strong evidence for stimulant use disorder.",
+    "id": 447,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is the goal of community reinforcement approaches?",
+    "back": "To build rewarding lower-risk or substance-free activities, relationships, routines, and practical stability that support change.",
+    "id": 448,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "When can family involvement be unsafe or inappropriate?",
+    "back": "When violence, coercion, rejection, privacy concerns, or other safety risks are present; assess safety and obtain consent first.",
+    "id": 449,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What can peer recovery workers provide?",
+    "back": "Encouragement, practical navigation, connection after discharge, and lived-experience support, without replacing medical or emergency care.",
+    "id": 450,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is a warm handoff in case management?",
+    "back": "Actively connecting with a service alongside the person, confirming an appointment, and addressing barriers to attending.",
+    "id": 451,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "Why are transitions high-risk periods for opioid overdose?",
+    "back": "Tolerance may fall after detoxification, hospitalization, incarceration, or treatment interruption, increasing overdose risk if opioid use resumes.",
+    "id": 452,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What belongs in a return-to-use prevention and response plan?",
+    "back": "Early warning signs, coping steps, supportive contacts, crisis numbers, and safer-use actions such as naloxone planning.",
+    "id": 453,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What makes an assessment trauma-informed?",
+    "back": "Explaining sensitive questions, seeking permission, allowing pauses, and avoiding forced detailed trauma disclosure during initial assessment.",
+    "id": 454,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "When is urgent emergency assessment needed in this setting?",
+    "back": "For suspected overdose, severe withdrawal, seizures, delirium, chest pain, serious infection, severe confusion, or immediate suicide or violence risk.",
+    "id": 455,
+    "chapter": 29,
+    "domain": "psychosocial_treatment"
+  },
+  {
+    "front": "What is the central goal when selecting a level of care?",
+    "back": "Use the least restrictive setting that can safely meet the person's current needs.",
+    "id": 456,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What does moving to a higher level of care mean?",
+    "back": "It is a response to changing risk or support needs, not a personal failure.",
+    "id": 457,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "Name common substance use disorder treatment settings.",
+    "back": "They include outpatient care, intensive outpatient care, day programs, residential treatment, medically managed withdrawal care, and hospital care.",
+    "id": 458,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What does outpatient substance use disorder care commonly include?",
+    "back": "It can include medication, counseling, medical and mental health care, harm-reduction support, testing when useful, and case management.",
+    "id": 459,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "When may intensive outpatient or day treatment be appropriate?",
+    "back": "When routine outpatient visits are insufficient but the person can remain safe outside program hours.",
+    "id": 460,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What should be clarified before residential treatment admission?",
+    "back": "Confirm medication continuity, medical and psychiatric capabilities, disability accommodations, and support for family responsibilities.",
+    "id": 461,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "Why is detoxification alone not sufficient treatment?",
+    "back": "It does not treat the underlying substance use disorder and must connect to ongoing care.",
+    "id": 462,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "Why can opioid overdose risk rise after detoxification or incarceration?",
+    "back": "Tolerance can decrease during reduced use, so returning to prior amounts can cause overdose.",
+    "id": 463,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What is a warm handoff?",
+    "back": "With consent, the sending and receiving services directly connect, confirm follow-up, share key information, and address barriers.",
+    "id": 464,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "When should discharge planning begin?",
+    "back": "It should begin early in care, rather than waiting until the day of discharge.",
+    "id": 465,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What areas should a discharge plan address?",
+    "back": "Address medications, health care, mental health follow-up, housing, income, food, transport, family needs, legal obligations, and peer support.",
+    "id": 466,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "How should a care team respond to a missed appointment?",
+    "back": "Use agreed contact methods, ask about barriers or safety concerns, and offer a timely return visit.",
+    "id": 467,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "Which symptoms require immediate medical escalation?",
+    "back": "Suspected overdose, seizure, delirium, severe withdrawal, serious intoxication, chest pain, stroke symptoms, severe infection, or marked confusion.",
+    "id": 468,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What should every level of care include for safety?",
+    "back": "A safety plan with warning signs, supportive contacts, crisis services, safer places, craving actions, and emergency instructions.",
+    "id": 469,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "Why is respectful, non-stigmatizing language a safety intervention?",
+    "back": "It makes people more likely to return for care after a lapse or other difficulty.",
+    "id": 470,
+    "chapter": 30,
+    "domain": "levels_of_care"
+  },
+  {
+    "front": "What does decision-specific capacity mean?",
+    "back": "Capacity is assessed for a particular decision at a particular time. It can change and is not automatically absent because of intoxication, diagnosis, or an unwise choice.",
+    "id": 471,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What abilities support capacity for a health care decision?",
+    "back": "The person can understand relevant information, retain it long enough to decide, weigh options and consequences, and communicate a choice.",
+    "id": 472,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "How should clinicians respond when capacity is uncertain and risk is serious?",
+    "back": "Use simple language, treat reversible contributors, reassess, involve a senior clinician, follow local procedures, and document the assessment and advice.",
+    "id": 473,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What is the minimum-necessary principle for confidential information?",
+    "back": "Share only the information needed for the legitimate care or legal purpose, with the fewest appropriate people and under applicable consent rules.",
+    "id": 474,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "When considering disclosure without consent, what steps are important?",
+    "back": "Check local law and policy, seek appropriate advice, disclose only necessary details, document the rationale, and inform the person unless unsafe or prohibited.",
+    "id": 475,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "Why is substance use alone not proof of child neglect?",
+    "back": "Parents and caregivers who use substances may provide safe care. Safeguarding decisions require specific observed or credible risks to a child or dependent adult.",
+    "id": 476,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What makes toxicology testing an incomplete basis for diagnosing substance use disorder?",
+    "back": "Results can be incomplete or affected by prescribed treatment. A result does not measure impairment, parenting ability, motivation, truthfulness, or diagnostic criteria.",
+    "id": 477,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What is harm reduction in substance use care?",
+    "back": "Harm reduction reduces preventable harm while respecting a person's current goals. It can include naloxone, sterile equipment, infection care, and safer-use information.",
+    "id": 478,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What information should an informed-consent discussion include?",
+    "back": "Discuss expected benefits, material risks, reasonable alternatives, likely consequences without treatment, and uncertainty. Check understanding in a way the person can use.",
+    "id": 479,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "Why should children or acquaintances not interpret clinical discussions?",
+    "back": "They may not interpret accurately, may compromise privacy, and can create pressure. Use qualified interpreters and adapt communication for individual needs.",
+    "id": 480,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What professional boundaries protect current patients and clinicians?",
+    "back": "Avoid romantic, sexual, financial, or exploitative relationships, significant gifts, personal social-media contact, borrowing money, and unsupported private transport.",
+    "id": 481,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "How should a clinician communicate with police or courts about a patient?",
+    "back": "Maintain the clinical role, explain what may be shared, seek consent where possible, and provide factual records rather than opinions beyond professional expertise.",
+    "id": 482,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What are urgent medical or psychiatric warning signs requiring emergency assessment?",
+    "back": "Examples include suspected overdose, severe intoxication or withdrawal, seizure, delirium, chest pain, stroke symptoms, severe infection, active suicidal intent, or unsafe psychosis.",
+    "id": 483,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What approach is appropriate when a person wants to leave despite significant risk?",
+    "back": "Stay calm, explain concerns, assess capacity, address barriers such as pain or withdrawal, offer alternatives, and use the least restrictive lawful option.",
+    "id": 484,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What language should be avoided in clinical records about substance use?",
+    "back": "Avoid judgmental labels such as drug seeker or manipulative. Record specific behavior, reported information, observations, clinical relevance, and actions taken.",
+    "id": 485,
+    "chapter": 31,
+    "domain": "ethics"
+  },
+  {
+    "front": "What is the goal of prevention policy in substance-related care?",
+    "back": "To reduce the chance that substance-related harm begins, worsens, or returns by changing risks, conditions, and access to care.",
+    "id": 486,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What is universal prevention?",
+    "back": "Prevention offered to whole populations, such as smoke-free policies, alcohol pricing policies, or school programs that build coping skills.",
+    "id": 487,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What is selective prevention?",
+    "back": "Prevention for groups with greater exposure to risk, such as people experiencing homelessness or young people leaving care.",
+    "id": 488,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What is indicated prevention?",
+    "back": "Support for people already showing early warning signs, before harms become more severe.",
+    "id": 489,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "Why is non-stigmatizing language important in prevention?",
+    "back": "Stigmatizing labels can delay help-seeking and worsen care. Person-first language supports respectful, accessible treatment.",
+    "id": 490,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What should routine substance-use screening include?",
+    "back": "Ask respectfully about substances, frequency, route, context, goals, withdrawal, overdose, mental health, medicines, and social supports.",
+    "id": 491,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "Why is toxicology testing not enough to diagnose a substance use disorder?",
+    "back": "A test does not measure severity, motivation, safety, or the whole person. Diagnosis is based on a clinical pattern over time.",
+    "id": 492,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "Name examples of protective factors in substance-related prevention.",
+    "back": "Supportive relationships, safe housing, cultural connection, meaningful work or school, primary care, coping skills, and trusting clinical relationships.",
+    "id": 493,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "How is harm reduction a prevention strategy?",
+    "back": "It reduces overdose, infection, injury, and other harms for people who may continue using substances, while creating opportunities for care.",
+    "id": 494,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "Why are transitions after detoxification, hospital discharge, or custody high risk?",
+    "back": "Tolerance may be lower while return to use remains possible, so a previously tolerated amount can cause overdose.",
+    "id": 495,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What should overdose discharge planning include when appropriate?",
+    "back": "Discuss risk, arrange overdose reversal medication, connect follow-up care, confirm a realistic appointment, and involve supports with permission.",
+    "id": 496,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What is a warm handoff?",
+    "back": "Helping a person contact the next service while present, addressing barriers such as transport or identification, and arranging follow-up.",
+    "id": 497,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "Why is mixing opioids with alcohol or benzodiazepines dangerous?",
+    "back": "These sedating substances can combine to slow or stop breathing, creating a potentially fatal overdose risk.",
+    "id": 498,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "What are key safeguards for digital risk-prediction tools?",
+    "back": "Protect privacy, evaluate bias transparently, include community oversight, and allow clinicians to challenge inaccurate results.",
+    "id": 499,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  },
+  {
+    "front": "How should clinicians respond after recurrence of substance use?",
+    "back": "Treat it as a signal to reassess stress, safety, treatment fit, and goals rather than as proof that care failed.",
+    "id": 500,
+    "chapter": 32,
+    "domain": "prevention_policy"
+  }
+]
